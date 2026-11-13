@@ -1,0 +1,102 @@
+/* Pages under the fixed header (lab 12) */
+.page {
+  min-height: 70vh;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: calc(var(--header-h) + 40px) var(--page-x) 20px;
+}
+
+.page-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+.page-title {
+  margin: 4px 0 4px;
+  color: #fff;
+  font-size: 2.4rem;
+  font-weight: 900;
+}
+
+.page-subtitle {
+  margin: 0;
+}
+
+.page-error {
+  padding: 26px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-left: 4px solid var(--accent);
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.page-error-title {
+  margin: 0 0 6px;
+  color: #fff;
+  font-size: 1.15rem;
+}
+
+.exam-table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.exam-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.exam-table th {
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  text-align: left;
+  text-transform: uppercase;
+}
+
+.exam-table td {
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--line);
+  color: #e4e4e9;
+}
+
+.exam-table tbody tr:hover {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.exam-id {
+  color: var(--star);
+  font-weight: 800;
+}
+
+.exam-title {
+  color: #fff;
+  font-weight: 700;
+}
+
+.exam-actions {
+  text-align: right;
+}
+
+.exam-count {
+  margin: 0;
+  padding: 12px 18px;
+  font-size: 0.85rem;
+}
+
+.exam-skeleton-row {
+  display: grid;
+  grid-template-columns: 60px 1fr 90px 120px 110px;
+  align-items: center;
+  gap: 18px;
+  padding: 16px 18px;
+  border-bottom: 1px solid var(--line);
+}
