@@ -15,6 +15,7 @@ semana y su historial de commits lleva el prefijo de la semana.
 | 10 | [`semana-10`](semana-10) | React: botón reutilizable, favoritas con estado, buscador con retardo y localStorage (parte de la semana 9) | — |
 | 11 | [`semana-11`](semana-11) | React: comunicación entre componentes, hooks propios, adaptador, avisos y estados de carga (parte de la semana 10, rama `semana-11`) | — |
 | 12 | [`semana-12`](semana-12) | Ajax y Servicios Web: React (semana 11) consume con Axios la API de Django del laboratorio 8 con CORS | [LAB08](https://github.com/leonel-m4/Desarrollo-de-Aplicaciones-Empresariales-LAB08) (API base) |
+| 13 | [`semana-13`](semana-13) | Comercio electrónico: app `catalog` (categorías y productos con imagen) en Django y tienda en React con capa de servicios | — |
 
 Las instrucciones para ejecutar cada proyecto están en el README de su
 carpeta, cuando existe.
